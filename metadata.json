@@ -1,0 +1,6 @@
+{
+  "name": "Sinapsi 3D",
+  "description": "Simulazione 3D interattiva del funzionamento dei neuroni cerebrali, del potenziale d'azione, della conduzione saltatoria mielinica e della trasmissione sinaptica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
